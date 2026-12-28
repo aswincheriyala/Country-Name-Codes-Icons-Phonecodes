@@ -399,6 +399,9 @@ const data = [
     code: 'NP', map: '🇳🇵', phoneCode: 977, value: 'Nepal',
   },
   {
+    code: 'NL', map: '🇳🇱', phoneCode: 31, value: 'Netherlands',
+  },
+  {
     code: 'NC', map: '🇳🇨', phoneCode: 687, value: 'New Caledonia',
   },
   {
